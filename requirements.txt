@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pypdf
+rank-bm25
+scikit-learn
+langchain-text-splitters
+google-genai
+python-dotenv
